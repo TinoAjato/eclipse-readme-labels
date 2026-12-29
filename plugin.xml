@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+  <extension point="org.eclipse.ui.decorators">
+    <decorator id="io.github.tinoajato.readmelabels.projects"
+        label="README Project Labels"
+        class="io.github.tinoajato.readmelabels.ProjectLabels"
+        adaptable="true" lightweight="true" state="true">
+      <description>Подписи проектов из комментария eclipse-description или заголовка README.md</description>
+      <enablement>
+        <objectClass name="org.eclipse.core.resources.IProject"/>
+      </enablement>
+    </decorator>
+  </extension>
+</plugin>
